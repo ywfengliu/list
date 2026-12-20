@@ -159,6 +159,42 @@ http://192.168.50.1:8686/rtp/239.11.0.124:5140
 http://192.168.50.1:8686/rtp/239.10.0.178:5140
 #EXTINF:-1,tvg-id="中国天气" tvg-name="中国天气" tvg-logo="https://epg.v1.mk/logo/中国天气.png" group-title="卫视",中国天气
 http://192.168.50.1:8686/rtp/239.10.0.177:5140
+#EXTINF:-1 group-title="卫视" ,贵州卫视4K
+ http://192.168.50.1:8686/rtp/239.11.0.92:5140 
+ http://192.168.50.1:8686/rtp/239.11.0.85:5140 
+#EXTINF:-1 group-title="卫视" ,辽宁卫视4K
+ http://192.168.50.1:8686/rtp/239.11.0.93:5140 
+#EXTINF:-1 group-title="卫视" ,重庆卫视4K
+ http://192.168.50.1:8686/rtp/239.11.0.94:5140 
+ http://192.168.50.1:8686/rtp/239.11.0.97:5140 
+#EXTINF:-1 group-title="卫视" ,江西卫视4K
+ http://192.168.50.1:8686/rtp/239.11.0.95:5140 
+ http://192.168.50.1:8686/rtp/239.11.0.98:5140 
+#EXTINF:-1 group-title="卫视" ,天津卫视4K
+ http://192.168.50.1:8686/rtp/239.11.0.96:5140 
+ http://192.168.50.1:8686/rtp/239.11.0.99:5140 
+
+#EXTINF:-1 group-title="央视" ,CCTV-8K
+ http://192.168.50.1:8686/rtp/239.10.0.134:5140 
+#EXTINF:-1 group-title="央视" ,CCTV-1
+ http://192.168.50.1:8686/rtp/239.11.0.69:5140 
+ http://192.168.50.1:8686/rtp/239.11.0.130:5140 
+#EXTINF:-1 group-title="央视" ,凤凰中文
+ http://192.168.50.1:8686/rtp/239.11.0.153:5140 
+#EXTINF:-1 group-title="央视" ,凤凰资讯
+ http://192.168.50.1:8686/rtp/239.11.0.154:5140 
+#EXTINF:-1 group-title="央视" ,求索记录
+ http://192.168.50.1:8686/rtp/239.10.0.221:5140 
+#EXTINF:-1 group-title="央视" ,CCTV经典
+ http://192.168.50.1:8686/rtp/239.10.0.151:5140 
+#EXTINF:-1 group-title="央视" ,CCTV高网频道
+ http://192.168.50.1:8686/rtp/239.10.0.164:5140 
+#EXTINF:-1 group-title="央视" ,国学
+ http://192.168.50.1:8686/rtp/239.10.0.186:5140 
+#EXTINF:-1 group-title="央视" ,世界地理
+ http://192.168.50.1:8686/rtp/239.10.0.190:5140 
+#EXTINF:-1 group-title="央视" ,梨园
+ http://192.168.50.1:8686/rtp/239.10.0.150:5140 
 #EXTINF:-1,tvg-id="铁路电视" tvg-name="铁路电视" tvg-logo="https://d.kstore.dev/download/8109/%E9%93%81%E8%B7%AF%E7%94%B5%E8%A7%86.jpg" group-title="卫视",铁路电视
 http://192.168.50.1:8686/udp/239.11.0.191:5140
 #EXTINF:-1,tvg-id="泸州新闻综合" tvg-name="泸州新闻综合" tvg-logo="https://epg.v1.mk/logo/泸州新闻综合.png" group-title="卫视",泸州新闻综合
